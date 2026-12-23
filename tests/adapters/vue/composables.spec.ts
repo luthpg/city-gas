@@ -55,7 +55,7 @@ describe('Vue Composables', () => {
   const TestComponent = defineComponent({
     setup() {
       const route = useRoute<AppRouteNames, AppRouteParams>();
-      const params = useParams<AppRouteNames, AppRouteParams>();
+      const params = useParams<AppRouteNames, AppRouteParams>('/profile');
       const navigate = useNavigate<AppRouteNames, AppRouteParams>();
 
       return () =>

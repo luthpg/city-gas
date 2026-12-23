@@ -16,11 +16,7 @@ vi.mock('@/env', () => ({
 }));
 
 type AppRouteNames =
-  | '/'
-  | '/about'
-  | '/users/show'
-  | '/users/[userId]'
-  | '/items/[itemId]/edit';
+  '/' | '/about' | '/users/show' | '/users/[userId]' | '/items/[itemId]/edit';
 
 interface AppRouteParams {
   '/': {};
