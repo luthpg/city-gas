@@ -4,12 +4,7 @@
 /* biome-ignore: auto generated file */
 
 export type RouteNames =
-  | '/about'
-  | '/config'
-  | '/'
-  | '/users/[userId]'
-  | '/users'
-  | '/users/show';
+  '/about' | '/config' | '/' | '/users/[userId]' | '/users' | '/users/show';
 
 export interface RouteParams {
   '/about': {};

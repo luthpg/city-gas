@@ -61,7 +61,7 @@ describe('React Hooks', () => {
 
   const TestComponent = ({ onRender }: { onRender: (data: any) => void }) => {
     const route = useRoute<AppRouteNames, AppRouteParams>();
-    const params = useParams<AppRouteNames, AppRouteParams>();
+    const params = useParams<AppRouteNames, AppRouteParams>('/profile');
     const router = useRouter<AppRouteNames, AppRouteParams>();
     const navigate = useNavigate<AppRouteNames, AppRouteParams>();
 
