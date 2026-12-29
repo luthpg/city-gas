@@ -306,14 +306,23 @@ pnpm run dev:r
 pnpm run dev:v
 ```
 
-### テストの実行
+### テストとチェックの実行
 
 ```bash
 # 全テストの実行
 pnpm test
 
 # 型チェック
+pnpm run typecheck
+
+# フォーマット・Lint（Biome による自動修正）
 pnpm run check
+
+# Lint・フォーマットチェック（CI 用）
+pnpm run lint
+
+# 全 CI チェックの実行（lint / typecheck / test / build）
+pnpm run ci
 ```
 
 ### Pull Request のガイドライン
@@ -321,7 +330,7 @@ pnpm run check
 1. 機能追加やバグ修正ごとにブランチを作成してください。
 2. 変更内容に対応するテストを追加してください。
 3. コミットメッセージは明確に記述してください。
-4. PRを作成する前に `pnpm test` と `pnpm run check` がパスすることを確認してください。
+4. PRを作成する前に `pnpm run ci`（`lint` / `typecheck` / `test` / `build`）がパスすることを確認してください。
 
 ---
 
