@@ -17,7 +17,6 @@ export default defineConfig({
     neverBundle: [
       'vite',
       'fast-glob',
-      'glob',
       'ts-morph',
       'react',
       'react-dom',

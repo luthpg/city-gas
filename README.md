@@ -310,14 +310,23 @@ pnpm run dev:r
 pnpm run dev:v
 ```
 
-### Running Tests
+### Running Tests and Checks
 
 ```bash
 # Run all tests
 pnpm test
 
 # Run type checks
+pnpm run typecheck
+
+# Format and lint (auto-fix with Biome)
 pnpm run check
+
+# Run lint/format check (CI)
+pnpm run lint
+
+# Run all CI checks (lint, typecheck, test, build)
+pnpm run ci
 ```
 
 ### Pull Request Guidelines
@@ -325,7 +334,7 @@ pnpm run check
 1.  Create a branch for each feature or bug fix.
 2.  Add tests corresponding to your changes.
 3.  Write clear and concise commit messages.
-4.  Ensure that `pnpm test` and `pnpm run check` pass before creating a PR.
+4.  Ensure that `pnpm run ci` (or `pnpm run lint`, `pnpm run typecheck`, `pnpm test`, and `pnpm run build`) passes before creating a PR.
 
 ---
 
